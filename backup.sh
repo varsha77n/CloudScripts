@@ -1,6 +1,6 @@
 #!/bin/bash
 
-echo "Backup Started"
+echo "Backup Installed"
 echo "Logging Enabled"
 echo "Backup Completed"
-echo "Email Notification Sent"
+echo "Email notification Sent"
